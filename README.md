@@ -1,17 +1,17 @@
 ## Menú principal
-<img width="1080" height="2400" alt="Interfaz01120952" src="https://github.com/user-attachments/assets/6c1372ef-ef51-48c7-8bfa-fa4295246338" />
+<img width="1080" height="2400" alt="Interfaz01121045" src="https://github.com/user-attachments/assets/1e95b93a-6dd1-427c-9417-c0b2fbc51e81" />
 
 
 
 ## Noticias UTEQ
-<img width="1080" height="2400" alt="Interfaz01121007" src="https://github.com/user-attachments/assets/4c45b628-9f3c-45d0-887a-0155931f14ac" />
+<img width="1080" height="2400" alt="Interfaz01121046" src="https://github.com/user-attachments/assets/46281314-659a-4611-a396-0ae213f0e7bf" />
 
 
 
 ## Videos de resúmenes semanales
-<img width="1080" height="2400" alt="Interfaz01121008" src="https://github.com/user-attachments/assets/4cde2bf8-e825-4cfb-96e1-84dc5fc59699" />
+<img width="1080" height="2400" alt="Interfaz01121048" src="https://github.com/user-attachments/assets/ae9aaac3-1c10-49f3-9590-ae220bda1726" />
 
 
 
 ## Revista mensual UTEQ
-<img width="1080" height="2400" alt="Interfaz01121027" src="https://github.com/user-attachments/assets/dc8567d5-60c2-4741-88c2-367cce801f4a" />
+<img width="1080" height="2400" alt="Interfaz01121047" src="https://github.com/user-attachments/assets/3c6ef6be-0e10-4b09-9b2d-22b62de00595" />
