@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="verde_uteq">#FF15633C</color>
+    <color name="texto">#FF49454F</color>
+    <color name="verde_oscuro">#FF0B3D26</color>
+    <color name="fondo_app">#FFF3F6F2</color>
+    <color name="verde_suave">#FFE4F0E7</color>
+    <color name="dorado">#FFE3B23C</color>
+</resources>

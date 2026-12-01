@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".ActNoticias">
+
+<ImageView android:layout_width="149dp" android:layout_height="143dp" android:importantForAccessibility="no" android:src="@drawable/marca_agua" android:layout_gravity="top|end" android:layout_marginTop="30dp" />
+<ImageView android:layout_width="match_parent" android:layout_height="110dp" android:importantForAccessibility="no" android:src="@drawable/onda_superior_lista" android:scaleType="fitXY" />
+<ImageView android:layout_width="match_parent" android:layout_height="58dp" android:importantForAccessibility="no" android:src="@drawable/onda_inferior" android:layout_gravity="bottom" android:scaleType="fitXY" />
+<View android:id="@+id/franjaEstado" android:layout_width="match_parent" android:layout_height="0dp" android:background="#00502D" />
+<LinearLayout android:id="@+id/contenido" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+<include layout="@layout/cabecera_uteq" />
+<ListView android:id="@+id/lvNoticias" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:clipToPadding="false" android:divider="@null" android:listSelector="@android:color/transparent" android:scrollbars="none" tools:listitem="@layout/item_noticia" />
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingHorizontal="28dp" android:paddingTop="4dp" android:layout_marginBottom="48dp">
+<View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/verde_uteq" />
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pie" android:textSize="13sp" android:textColor="@color/verde_uteq" android:layout_marginHorizontal="14dp"/>
+<View android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1" android:background="@color/verde_uteq" />
+</LinearLayout>
+</LinearLayout>
+</FrameLayout>
